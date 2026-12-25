@@ -1,0 +1,146 @@
+[
+  {
+    "id": "scenario-001",
+    "exposure": 76277,
+    "signal": 0.891,
+    "urgency": 8
+  },
+  {
+    "id": "scenario-002",
+    "exposure": 71715,
+    "signal": 0.524,
+    "urgency": 4
+  },
+  {
+    "id": "scenario-003",
+    "exposure": 82944,
+    "signal": 0.877,
+    "urgency": 9
+  },
+  {
+    "id": "scenario-004",
+    "exposure": 14983,
+    "signal": 0.261,
+    "urgency": 3
+  },
+  {
+    "id": "scenario-005",
+    "exposure": 16170,
+    "signal": 0.376,
+    "urgency": 5
+  },
+  {
+    "id": "scenario-006",
+    "exposure": 45820,
+    "signal": 0.697,
+    "urgency": 7
+  },
+  {
+    "id": "scenario-007",
+    "exposure": 58087,
+    "signal": 0.231,
+    "urgency": 3
+  },
+  {
+    "id": "scenario-008",
+    "exposure": 11126,
+    "signal": 0.856,
+    "urgency": 9
+  },
+  {
+    "id": "scenario-009",
+    "exposure": 20290,
+    "signal": 0.367,
+    "urgency": 8
+  },
+  {
+    "id": "scenario-010",
+    "exposure": 55854,
+    "signal": 0.893,
+    "urgency": 4
+  },
+  {
+    "id": "scenario-011",
+    "exposure": 2854,
+    "signal": 0.851,
+    "urgency": 4
+  },
+  {
+    "id": "scenario-012",
+    "exposure": 87526,
+    "signal": 0.244,
+    "urgency": 3
+  },
+  {
+    "id": "scenario-013",
+    "exposure": 48506,
+    "signal": 0.418,
+    "urgency": 7
+  },
+  {
+    "id": "scenario-014",
+    "exposure": 73491,
+    "signal": 0.221,
+    "urgency": 3
+  },
+  {
+    "id": "scenario-015",
+    "exposure": 13846,
+    "signal": 0.799,
+    "urgency": 9
+  },
+  {
+    "id": "scenario-016",
+    "exposure": 76246,
+    "signal": 0.424,
+    "urgency": 5
+  },
+  {
+    "id": "scenario-017",
+    "exposure": 72541,
+    "signal": 0.348,
+    "urgency": 2
+  },
+  {
+    "id": "scenario-018",
+    "exposure": 20242,
+    "signal": 0.462,
+    "urgency": 3
+  },
+  {
+    "id": "scenario-019",
+    "exposure": 5783,
+    "signal": 0.93,
+    "urgency": 4
+  },
+  {
+    "id": "scenario-020",
+    "exposure": 83449,
+    "signal": 0.555,
+    "urgency": 7
+  },
+  {
+    "id": "scenario-021",
+    "exposure": 83994,
+    "signal": 0.242,
+    "urgency": 1
+  },
+  {
+    "id": "scenario-022",
+    "exposure": 45932,
+    "signal": 0.464,
+    "urgency": 9
+  },
+  {
+    "id": "scenario-023",
+    "exposure": 32926,
+    "signal": 0.473,
+    "urgency": 8
+  },
+  {
+    "id": "scenario-024",
+    "exposure": 72892,
+    "signal": 0.324,
+    "urgency": 2
+  }
+]
